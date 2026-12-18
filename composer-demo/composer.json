@@ -1,0 +1,9 @@
+{
+    "name": "sinhvien/composer-demo",
+    "description": "Thu nghiem Composer",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "nesbot/carbon": "^3.15"
+    }
+}
